@@ -1,1 +1,1 @@
-Tearrform-IAC tool
+Terraform-IAC tool
