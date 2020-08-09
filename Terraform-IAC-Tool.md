@@ -1,11 +1,9 @@
-Terraform-IAC tool
 
 
 
-***
 
 How to Provision EC2 based HTTP Servers on AWS?
-***
+
 
 **step1#**
 
@@ -13,7 +11,7 @@ create a  terraform Project.
 
 **step2#**
 
-create a main.tf file --> create resources(EC2-instance) on a cloud Provider(we are using AWS).
+create a main.tf file --> create resources(EC2-instance) on Provider(AWS).
 
 **/main.tf**
 ```java
@@ -64,9 +62,9 @@ resource "aws_security_group" "http_server_sg" {
 
 ```java
 terraform  fmt
-terraform validate //check for 
+terraform  validate //check for 
 
-terraform apply  //this creates  resources on Cloud(AWS)
+terraform  apply  //this creates  resources on Cloud(AWS)
 ```
 		
 		
