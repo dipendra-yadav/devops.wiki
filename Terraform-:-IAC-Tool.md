@@ -70,4 +70,4 @@ terraform  apply  //this creates  resources on Cloud(AWS)
 		
 		
 		
-[refer ](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/security_group   )
+[terraform security groups](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/security_group   )
