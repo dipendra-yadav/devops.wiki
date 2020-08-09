@@ -83,3 +83,23 @@ resource "aws_instance" "http_server" {
 }
 		
 ````
+
+**/variables.tf**
+```java
+variable "aws_key_pair" {
+  default = "~/aws/aws_keys/default-ec2.pem"
+}
+```
+
+**/outputs.tf**
+
+```java
+output "aws_security_group_http_server_complete_details" {
+  value = aws_security_group.http_server_sg
+}
+
+
+output "aws_instance_http_server_complete_details" {
+  value = aws_instance.http_server.public_dns
+}
+```
