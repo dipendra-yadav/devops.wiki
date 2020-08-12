@@ -73,4 +73,8 @@ pipeline {
 ````
 }
 
+scripted PipeLine vs  Declarative PipeLine
+***
+
+
 **Refer Repo - jenkins-devops-microservice-pipeline**
