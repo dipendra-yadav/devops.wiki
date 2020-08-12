@@ -2,15 +2,23 @@
 ***
 
 
-step1# compose docker file// we a have used docker-compse file.(docker-compose must be installed)
-       install plugins for your Jenkins.
+>step1
+compose docker file// we a have used docker-compse file.(docker-compose must be installed)
+install plugins for your Jenkins.
 
-step2# run the container.
+> step2 
+> run the container.
 
-step3# create PipeLine.
+> step3 
+> create PipeLine.
 
 
-step4# create script//PipeLine
+> step4
+> create script//PipeLine
+
+**/Jenkinsfile**
+
+```java
 //SCRIPTED
 /*node {
 	stage('Build') {
@@ -64,7 +72,7 @@ pipeline {
 
 	}
 
-	
+````
 }
 
-Refer - jenkins-devops-microservice-pipeline
+**Refer Repo - jenkins-devops-microservice-pipeline**
