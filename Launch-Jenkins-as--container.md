@@ -9,11 +9,9 @@ install plugins for your Jenkins.
 > step2 
 > run the container.
 
-> step3 
-> create PipeLine.
 
 
-> step4
+> step3
 > create script//PipeLine
 
 **/Jenkinsfile**
