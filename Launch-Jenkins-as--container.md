@@ -2,7 +2,8 @@
 ***
 
 
-step1# compose docker file// we a have used docker-compse file.(docker-compse must be installed).
+step1# compose docker file// we a have used docker-compse file.(docker-compose must be installed)
+       install plugins for your Jenkins.
 
 step2# run the container.
 
