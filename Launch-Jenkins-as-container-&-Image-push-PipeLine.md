@@ -125,7 +125,7 @@ pipeline {
 	
 }
 ````
-> step4#  docker Image Push
+> step4  docker Image Push
 ````java
 //DECLARATIVE
 pipeline {
