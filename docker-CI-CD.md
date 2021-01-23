@@ -38,7 +38,7 @@ docker run -p 5000:5000 yadavdipendra/hello-world-nodejs:0.0.1.RELEASE
 docker run -d -p 5000:5000 in28min/hello-world-nodejs:0.0.1.RELEASE   //detached Mode
 docker logs 04e52ff9270f5810eefe1f77222852dc1461c22440d4ecd6228b5c38f09d838e<<id of the container>>
 docker logs 04e5
-docker logs  -f 04e5 //terminal will tried to the  Log
+docker logs  -f 04e5 //terminal will tied to the  Log
 
 #Images
 docker images  
